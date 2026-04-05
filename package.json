@@ -1,0 +1,38 @@
+{
+  "name": "poc-ecommerce-checkout-stock-reservation",
+  "version": "1.0.0",
+  "description": "Proof of Concept: E-commerce checkout system with robust stock reservation to prevent overselling",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "seed": "node src/db/seed.js",
+    "worker": "node src/workers/index.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "checkout",
+    "stock-reservation",
+    "poc",
+    "inventory-management"
+  ],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "pg": "^8.11.3",
+    "redis": "^4.6.12",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "cron": "^3.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
